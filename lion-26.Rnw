@@ -127,7 +127,7 @@ This is what we have done in this case: a flag indicates whether the program sho
 %PABLO: por qué hacer esta diferenciación de 120 y 120? Se usa luego para comparar?
 % Porque cada vez que se mide sale una cosa. En el nuevo paper lo verás - JJ
 
-<<evoapps.baseline.results, echo=FALSE, warnings=FALSE, message=FALSE, fig.height=2.5, fig.pos="h!tb", fig.cap="PKG energy (in Joules) as a function of time for baseline experiments; shapes are related to P and color to D">>=
+<<evoapps.baseline.results, echo=FALSE, warnings=FALSE, message=FALSE, fig.height=2.5, fig.pos="h!tb", fig.cap="PKG energy (in Joules) as a function of time for baseline (no workload) experiments; shapes are related to population size and color to problem dimension.">>=
 library(dplyr)
 # read RDS file data/energy-full-data.rds
 readRDS("data/energy-full-data.rds") -> baseline_results
